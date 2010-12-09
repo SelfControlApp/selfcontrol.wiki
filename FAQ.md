@@ -2,7 +2,7 @@
 
 1. Open SelfControl and click "edit blocklist"
 
-http://visitsteve.com/foryou/eyebeamdev/first%20question-1_step.png
+[[http://visitsteve.com/foryou/eyebeamdev/first%20question-1_step.png]]
 
 
 2. Add sites by pressing the + button and typing them in (i.e. facebook.com)
