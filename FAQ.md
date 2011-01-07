@@ -8,11 +8,11 @@
 
 [[http://visitsteve.com/foryou/eyebeamdev/first%20question_2-step.png]]
 
-3. Set the timer for 5 minutes and try to visit Facebook.
+3. Set the timer for 15 minutes and try to visit Facebook.
 
 [[http://visitsteve.com/foryou/eyebeamdev/first%20question_3-step.png]]
 
-Repeat steps one and two for any site you'd like to block
+Add more sites you'd like to block and get busy.
 
 ## Q: How do I disable SelfControl once it has started?
 
