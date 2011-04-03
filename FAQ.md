@@ -1,6 +1,6 @@
 ## Q: I don't get it, how do I block Facebook?
 
-It's pretty simple, here we go...
+
 
 1. Open SelfControl and click "edit blocklist"
 
