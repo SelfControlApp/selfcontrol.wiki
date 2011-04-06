@@ -1,7 +1,5 @@
-## Q: Are there any instructions?
-
-##A: 
-The next web wrote some basic instructions. [[http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/]]
+## Q: Are there any instructions? 
+TheNextQeb wrote some basic instructions with pictures. [[http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/]]
 
 ## Q: I don't get it, how do I block Facebook?
 
