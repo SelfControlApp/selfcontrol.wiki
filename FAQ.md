@@ -73,4 +73,4 @@ No! We're not your personal computer programmers! BUT hey, you could do it. This
 We have a ticket to track progress on the windows version:
 [[http://dev.eyebeam.org/projects/selfcontrol-app/ticket/242]]
 
-Who's gonna step up and help the poor windows chumps?
+And here's some code: [[https://github.com/shriphani/WinSelfControl]]
