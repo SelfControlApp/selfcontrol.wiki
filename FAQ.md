@@ -23,7 +23,7 @@ You can't.  That's the idea.  Just wait.
 
 **"But, but but..."** you say.
 
-Seriously, chill out. It's not the end of the world. The timer will run out and you will have your internet again. In the meantime, curl up in a ball under your desk and maybe that will make you feel better.
+Seriously, chill out. It's not the end of the world. The timer will run out and you will have your internet again. In the meantime, curl up in a ball under your desk and rock back and forth for a while, maybe that will make you feel better?
 
 ## Q: I deleted the application, will that do anything?
 
@@ -49,6 +49,10 @@ If that doesn't work, SelfControl blocks websites based on the machine the site 
 This is a bug that happens occasionally. Get in touch via visitsteve.com/contact and we'll send you a fix.
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before, and you will too!
+
+## Q: Ok, I ran the SelfControl Killer Application, but now I can't do a new block!
+
+Change the time of the block and add something to the blacklist, then try again.
 
 ## Q: Can I specify ports instead of web addresses?
 
