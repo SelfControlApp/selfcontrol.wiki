@@ -11,7 +11,7 @@ Seriously, chill out. It's not the end of the world.
 
 The timer will run out and the internet will come back again. In the meantime, you may find comfort in curling up in a ball under your desk and rocking back and forth for a while.
 
-#### Q: I deleted the application, will that do anything?
+##### Q: I deleted the application, will that do anything?
 
 No.
 
@@ -43,7 +43,7 @@ This is a bug that happens occasionally. Get in touch via [visitsteve.com/contac
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
 
-#### Q: Ok, I ran the SelfControl Killer Application, but now I can't do a new block!
+##### Q: Ok, I ran the SelfControl Killer Application, but now I can't do a new block!
 
 Change the time of the block and add something to the blacklist, then try again.
 
@@ -63,7 +63,7 @@ Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
 Maybe you could even post the file on your website to share. Unless it's embarrassing.
 
-### Q: Are you planning on making a Windows version? or Can you add ________ feature that I think is really important?
+### Q: Are you planning on making a Windows version? or Can you add ________ feature that is really important to me?
 
 No.
 
