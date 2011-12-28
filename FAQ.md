@@ -19,6 +19,10 @@ No.
 
 Yes, and you can learn about it here [[Tweaking Max Block Length and Block Length Interval]].
 
+### Q: Other sites I didn't list are getting blocked, why? (like news.google also blocks google)
+
+This is a [known issue](https://github.com/slambert/selfcontrol/issues/7) with some larger sites.
+
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
 
