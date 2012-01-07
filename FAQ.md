@@ -67,7 +67,13 @@ Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
 Maybe you could even post the file on your website to share. Unless it's embarrassing.
 
-### Q: Are you planning on making a Windows version? or Can you add ________ feature that is really important to me?
+### Q: Are you planning on making a Windows version?
+
+No.
+
+There's some Windows versions by others and one listed on [visitsteve.com](http://visitsteve.com/made/selfcontrol) called [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+
+### Q: Can you add ________ feature that is really important to me?
 
 No.
 
@@ -78,4 +84,4 @@ We have a ticket to track progress on the windows version:
 
 And here's some code: [[https://github.com/shriphani/WinSelfControl]]
 
-And this guy made [Cold Turkey](http://getcoldturkey.com/) for Windows that seems to work
+I hired someone on [vworker.com](http://vworker.com). You could try that.
