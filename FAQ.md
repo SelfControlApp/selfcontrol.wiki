@@ -71,7 +71,10 @@ Maybe you could even post the file on your website to share. Unless it's embarra
 
 No.
 
-There's some Windows versions by others and one listed on [visitsteve.com](http://visitsteve.com/made/selfcontrol) called [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+But try these:
+
+* [SelfRestraint](http://parker.kuivi.la/projects/selfrestraint.html) - GPL and based on SelfControl
+*  [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
 
 ### Q: Can you add ________ feature that is really important to me?
 
