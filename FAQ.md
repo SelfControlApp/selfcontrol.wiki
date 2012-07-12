@@ -1,5 +1,5 @@
 ### Q: Are there any instructions? 
-No. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
+No. Hopefully you don't need them. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
 
 ### Q: How do I disable SelfControl once it has started?
 
@@ -43,11 +43,11 @@ If that doesn't work, SelfControl blocks websites based on the machine the site 
 
 ### Q: SelfControl's timer is at 00:00 but it hasn't stopped blocking and I can't start a new block. And I'm freaking out!!!
 
-This is a bug that happens occasionally. Get in touch via [visitsteve.com/contact](http://visitsteve.com/contact), select the right subject line, and he'll send you a fix pretty quickly.
+This is a known bug that happens occasionally for a small fraction of users. Get in touch via [visitsteve.com/contact](http://visitsteve.com/contact), mention the 00:00 bug in the subject line, and he'll send you a fix pretty quickly.
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
 
-##### Q: Ok, I ran the SelfControl Killer Application, but now I can't do a new block!
+##### Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
 
 Change the time of the block and add something to the blacklist, then try again.
 
