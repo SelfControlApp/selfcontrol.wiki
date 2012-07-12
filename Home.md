@@ -6,8 +6,8 @@ Is email a distraction? SelfControl is an OS X application which blocks access t
 
 More info on [[Steve Lambert's website|http://visitsteve.com/work/selfcontrol]]
 
-Frequently Asked Questions: [[FAQ]]
-Change intervals and Max block time by [[Tweaking Max Block Length and Block Length Interval]]
-Related Projects [[Related Projects]]
+* Frequently Asked Questions: [[FAQ]]
+* Change intervals and Max block time by [[Tweaking Max Block Length and Block Length Interval]]
+* Related Projects [[Related Projects]]
 
 SelfControl is an Free and Open Source project. If you want it to work "better" or differently (like work on [[Linux!|http://svn.jklmnop.net/projects/SelfControl.html]] or "windows":http://parker.kuivi.la/projects/selfrestraint.html), you are free to make those changes or hire someone to do so. We'll be happy to include your code.
