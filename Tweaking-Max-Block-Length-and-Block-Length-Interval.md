@@ -10,3 +10,9 @@ So, for example, to change it to a month-long maximum block with intervals at ea
 defaults write org.eyebeam.SelfControl MaxBlockLength -int 43829
 defaults write org.eyebeam.SelfControl BlockLengthInterval -int 1440
 ```
+
+***
+
+## Automate with an AppleScript
+
+Karl James Pestka wrote an AppleScript to automate SelfControl. Information on it is on [macosxhints.com](http://hints.macworld.com/article.php?story=20100801214648362).
