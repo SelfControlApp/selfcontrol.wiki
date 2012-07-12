@@ -2,9 +2,9 @@
 
 Is email a distraction? SelfControl is an OS X application which blocks access to mail servers and websites for a predetermined period of time. It can not be undone by the app or by a restart – you must wait for the timer to run out.
 
-[[Download! | https://github.com/slambert/selfcontrol/downloads]].
+[[Click here to download SelfControl | https://github.com/downloads/slambert/selfcontrol/SelfControl-1.4.zip]].
 
-More info on [[Steve Lambert's website|http://visitsteve.com/work/selfcontrol]]
+For more info, see our [[website|http://selfcontrolapp.com]]
 
 * Frequently Asked Questions: [[FAQ]]
 * Change intervals and Max block time by [[Tweaking Max Block Length and Block Length Interval]]
