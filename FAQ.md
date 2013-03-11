@@ -19,9 +19,9 @@ No.
 
 Yes, and you can learn about it here [[Tweaking Max Block Length and Block Length Interval]].
 
-### Q: Other sites I didn't list are getting blocked, why? (like news.google also blocks google)
+### Q: Other sites I didn't list are getting blocked, why?
 
-This is a [known issue](https://github.com/slambert/selfcontrol/issues/7) with some larger sites.
+We block all sites that run on the same servers as a site on your block list. For some larger sites, this can be surprising.
 
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
@@ -50,6 +50,10 @@ In the meantime: chill out, take some deep breaths, and get some perspective. Pe
 ##### Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
 
 Change the time of the block and add something to the blacklist, then try again.
+
+#### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
+
+This seems to be an issue with Firefox, mainly. Clear your browser cache, restart your browser, and your problem should go away.
 
 ### Q: Can I specify ports instead of web addresses?
 
