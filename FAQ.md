@@ -47,13 +47,17 @@ This is a known bug that happens occasionally for a small fraction of users. Get
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
 
-##### Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
+##### Follow up Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
 
 Change the time of the block and add something to the blacklist, then try again.
 
-#### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
+### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
 
 This seems to be an issue with Firefox, mainly. Clear your browser cache, restart your browser, and your problem should go away.
+
+### Q: SelfControl says it is disabled, what do I do?
+
+This is usually because you have nothing on your blocklist and/or the timer is set to 0.
 
 ### Q: Can I specify ports instead of web addresses?
 
@@ -78,7 +82,7 @@ No.
 But try these:
 
 * [SelfRestraint](http://parker.kuivi.la/projects/selfrestraint.html) - GPL and based on SelfControl
-*  [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+* [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
 
 ### Q: Can you add ________ feature that is really important to me?
 
