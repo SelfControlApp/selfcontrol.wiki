@@ -41,7 +41,7 @@ First, try:
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
 
-### Q: SelfControl's timer is at 00:00 but it hasn't stopped blocking and I can't start a new block. And I'm freaking out!!!
+### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
 
 This is a known bug that happens occasionally for a small fraction of users. Get in touch via [visitsteve.com/contact](http://visitsteve.com/contact), mention the 00:00 bug in the subject line, and he'll send you a fix pretty quickly.
 
