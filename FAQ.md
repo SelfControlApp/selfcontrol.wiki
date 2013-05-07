@@ -43,7 +43,7 @@ If that doesn't work, SelfControl blocks websites based on the machine the site 
 
 ### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
 
-This is a known bug that happens occasionally for a small fraction of users. Get in touch via [visitsteve.com/contact](http://visitsteve.com/contact), mention the 00:00 bug in the subject line, and he'll send you a fix pretty quickly.
+This is a known bug that happens occasionally for a small fraction of users. Read closely: Fill out the form under **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time.
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
 
