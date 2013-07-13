@@ -1,3 +1,17 @@
+### Q: Are you planning on making a Windows version?
+
+No.
+
+But try these:
+
+* [SelfRestraint](http://parker.kuivi.la/projects/selfrestraint.html) - GPL and based on SelfControl
+* [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+
+There's also a linux version:
+
+* [SelfControl for Linux](http://svn.jklmnop.net/projects/SelfControl.html)
+
+
 ### Q: Are there any instructions? 
 No. Hopefully you don't need them. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
 
@@ -74,15 +88,6 @@ Yes. using :port or *:port notation, gives some flexibility. For example, if you
 Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
 Maybe you could even post the file on your website to share. Unless it's embarrassing.
-
-### Q: Are you planning on making a Windows version?
-
-No.
-
-But try these:
-
-* [SelfRestraint](http://parker.kuivi.la/projects/selfrestraint.html) - GPL and based on SelfControl
-* [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
 
 ### Q: Can you add ________ feature that is really important to me?
 
