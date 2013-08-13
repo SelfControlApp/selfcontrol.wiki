@@ -11,13 +11,27 @@ There's also a linux version:
 
 * [SelfControl for Linux](http://svn.jklmnop.net/projects/SelfControl.html)
 
+### Q: How do I block twitter?
 
-### Q: Are there any instructions? 
-No. Hopefully you don't need them. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
+You would add http://twitter.com to your block list, which would prevent you from accessing the twitter website.
+
+And adding http://api.twitter.com would prevent your twitter application from connecting.
+
+### Q: Are there any other instructions? 
+
+No. 
+
+Hopefully you don't need them. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
+
+###
 
 ### Q: How do I disable SelfControl once it has started?
 
-You can't.  That's the idea.  Just wait.
+You can't.  
+
+That's the idea.  
+
+Just wait.
 
 **"But, but but..."** you say.
 
