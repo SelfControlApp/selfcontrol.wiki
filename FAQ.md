@@ -115,3 +115,5 @@ We have a ticket to track progress on the windows version:
 And here's some code: [[https://github.com/shriphani/WinSelfControl]]
 
 I hired someone on [vworker.com](http://vworker.com). You could try that.
+
+### Q: Can I edit my black/white list once i have started SelfControl?
