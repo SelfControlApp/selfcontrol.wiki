@@ -17,6 +17,8 @@ You would add http://twitter.com to your block list, which would prevent you fro
 
 And adding http://api.twitter.com would prevent your twitter application from connecting.
 
+These URLs may change, but this should get you started.
+
 ### Q: Are there any other instructions? 
 
 No. 
@@ -42,6 +44,10 @@ The timer will run out and the internet will come back again. In the meantime, y
 ##### Q: I deleted the application, will that do anything?
 
 No.
+
+##### Q: I did some stuff with the terminal that I read on a cool tech site, but it didn't work, what do I do now?
+
+We don't know what you did or why you would do follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
 
 ### Q: Can I make the block time or intervals longer?
 
@@ -74,6 +80,10 @@ If that doesn't work, SelfControl blocks websites based on the machine the site 
 This is a known bug that happens occasionally for a small fraction of users. *Read closely*: Fill out the form *under* **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time.
 
 In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
+
+##### Follow up Q: Ok, I downloaded the SelfControl Killer Application you sent me, but it says "Can not be opened because its author is an unidentified developer" what do I do?
+
+The problem you mention is not a problem with the program, but a setting in OS X. You can learn more and solve it by searching the web [like this](https://duckduckgo.com/?q=can+not+be+opened+because+its+author+is+an+unidentified+developer). Good luck!
 
 ##### Follow up Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
 
@@ -109,11 +119,8 @@ No.
 
 BUT hey, you could do it. This is a free and open source project and you are welcome to alter the software however you like. Or you could hire someone to. It might cost less than you expect. We'd also be interested in seeing your code and incorporating your possibly awesome ideas so consider forking the project here on github.
 
-We have a ticket to track progress on the windows version:
-[[http://dev.eyebeam.org/projects/selfcontrol-app/ticket/242]]
-
-And here's some code: [[https://github.com/shriphani/WinSelfControl]]
-
 I hired someone on [vworker.com](http://vworker.com). You could try that.
 
 ### Q: Can I edit my black/white list once i have started SelfControl?
+
+Yes.
