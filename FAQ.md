@@ -1,19 +1,3 @@
-- [Q: Are you planning on making a Windows, Linux, or iOS version?](#qareyouplanningonmakingawindowsversion)
-- [Q: How do I block twitter?](#qhowdoiblocktwitter)
-- [Q: Are there any other instructions?](#qarethereanyotherinstructions)
-- [Q: How do I disable SelfControl once it has started?](#qhowdoidisableselfcontrolonceithasstarted) 
-- [Q: Can I make the block time or intervals longer?](#qcanimaketheblocktimeorintervalslonger)
-- [Q: Other sites I didn’t list are getting blocked, why?](#qothersitesididntlistaregettingblockedwhy)
-- [Q: The block is over but I still can’t access the site or can only access part of it, how can I fix it?](#qtheblockisoverbutistillcantaccessthesiteorcanonlyaccesspartofithowcanifixit)
-- [Q: I blocked a website with SelfControl but I can still access the site, what do I do?](#qiblockedawebsitewithselfcontrolbuticanstillaccessthesitewhatdoido)
-- [Q: SelfControl’s timer is at 00:00 and I can’t start a new block. And I’m freaking out!!!](#qselfcontrolstimerisat0000andicantstartanewblockandimfreakingout)
-- [Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?](#qsomewebsitesarelookingreallyweirduglyafteristartedselfcontrolwhatdoido)
-- [Q: SelfControl says it is disabled, what do I do?](#qselfcontrolsaysitisdisabledwhatdoido)
-- [Q: Can I specify ports instead of web addresses?](#qcanispecifyportsinsteadofwebaddresses)
-- [Q: Can I save my blacklists and whitelists?](#qcanisavemyblacklistsandwhitelists)
-- [Q: Can you add \_\_\_\_\_\_\_\_ feature that is really important to me?](#qcanyouaddfeaturethatisreallyimportanttome)
-- [Q: Can I edit my black/white list once I have started SelfControl?](#qcanieditmyblackwhitelistonceihavestartedselfcontrol)
-
 ### Q: Are you planning on making a Windows, Linux, or iOS version?
 
 No.
