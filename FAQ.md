@@ -13,7 +13,7 @@ There's also a Linux version:
 
 * [SelfControl for Linux](http://svn.jklmnop.net/projects/SelfControl.html)
 
-iOS is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code.
+**iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
 
 ### Q: How do I block twitter?
 
