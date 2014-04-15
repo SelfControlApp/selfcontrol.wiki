@@ -129,4 +129,4 @@ I hired someone on [vworker.com](http://vworker.com). You could try that.
 
 Yes.
 
-### Q: Hey, I am trying to make a project using your program. I was wondering how I would make the program when it opens it automatically starts the timer blocking websites?
+### Q: Hey, I am trying to make a project using your program. I was wondering how I would make the program so when it opens, it automatically starts the timer blocking websites?
