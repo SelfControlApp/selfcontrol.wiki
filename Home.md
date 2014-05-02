@@ -11,4 +11,4 @@ For more info, see our [[website|http://selfcontrolapp.com]]
 * [[Building SelfControl]] from source
 * [[Related Projects]]
 
-SelfControl is an Free and Open Source project. If you want it to work "better" or differently (like work on [[Linux!|http://svn.jklmnop.net/projects/SelfControl.html]] or [[windows|http://parker.kuivi.la/projects/selfrestraint.html]]), you are free to make those changes or hire someone to do so. We will be happy to include your code.
+SelfControl is an Free and Open Source project. If you want it to work "better" or differently (like work on [[Linux!|http://svn.jklmnop.net/projects/SelfControl.html]] or [[windows|https://github.com/ParkerK/selfrestraint/]]), you are free to make those changes or hire someone to do so. We will be happy to include your code.
