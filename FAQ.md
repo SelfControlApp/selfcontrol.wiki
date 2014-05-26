@@ -116,6 +116,9 @@ Yes. using :port or *:port notation, gives some flexibility. For example, if you
 Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
 Maybe you could even post the file on your website to share. Unless it's embarrassing.
+### Q: Can I edit my black/white list once i have started SelfControl?
+
+Yes.
 
 ### Q: Can you add ________ feature that is really important to me?
 
@@ -125,10 +128,10 @@ BUT hey, you could do it. This is a free and open source project and you are wel
 
 I hired someone on [vworker.com](http://vworker.com). You could try that.
 
-### Q: Can I edit my black/white list once i have started SelfControl?
-
-Yes.
-
 ### Q: Hey, I am trying to make a project using your program. I was wondering how I would make the program so when it opens, it automatically starts the timer blocking websites?
 
+See the previous answer.
+
 ### Q: An auto block function set to an inputted time to start would definitely add value to this application. Hopefully we may see that in a future update?
+
+See the previous answer.
