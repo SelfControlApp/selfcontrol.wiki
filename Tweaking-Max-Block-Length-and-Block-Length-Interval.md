@@ -9,7 +9,7 @@ defaults write org.eyebeam.SelfControl BlockLengthInterval -int [block length in
 So, for example, to change it to a month-long maximum block with intervals at each day, you could use:
 
 ```tcsh
-defaults write org.eyebeam.SelfControl MaxBlockLength -int 43829
+defaults write org.eyebeam.SelfControl MaxBlockLength -int 43200
 defaults write org.eyebeam.SelfControl BlockLengthInterval -int 1440
 ```
 
