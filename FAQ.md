@@ -23,6 +23,8 @@ And adding http://api.twitter.com would prevent your twitter application from co
 
 These URLs may change, but this should get you started.
 
+For whitelisting (meaning blocking everything but a certain site) users reported that adding `:443` to the urls for sites like spotify and google drive have worked.
+
 ### Q: Are there any other instructions? 
 
 No. 
