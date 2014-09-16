@@ -137,3 +137,5 @@ See the previous answer.
 ### Q: An auto block function set to an inputted time to start would definitely add value to this application. Hopefully we may see that in a future update?
 
 See the previous answer.
+
+### Q: Hi, just wondering if you could explain in the SelfControl app, what is an Interval? And what is its purpose?
