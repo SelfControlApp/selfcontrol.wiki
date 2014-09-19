@@ -140,4 +140,4 @@ See the previous answer.
 
 ### Q: Hi, just wondering if you could explain in the SelfControl app, what is an Interval? And what is its purpose?
 
-### Q: Hi, the SelfControl does not seem to block https://duckduckgo.com, I put this address into the blacklist, but it does not work, why?
+### Q: Hi, the SelfControl does not seem to work with OSX 10.9.5, can you update the software?
