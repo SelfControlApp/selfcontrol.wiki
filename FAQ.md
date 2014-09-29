@@ -118,6 +118,11 @@ Yes. using :port or *:port notation, gives some flexibility. For example, if you
 Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
 Maybe you could even post the file on your website to share. Unless it's embarrassing.
+
+### Q: Can I run SelfControl from the command-line?
+
+You sure can! Check out [[Running SelfControl from the Terminal]] for details. Advanced users can use the CLI to write scripts that make SelfControl do what they want.
+
 ### Q: Can I edit my black/white list once i have started SelfControl?
 
 Yes.
