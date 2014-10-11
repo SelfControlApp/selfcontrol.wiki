@@ -134,15 +134,3 @@ No.
 BUT hey, you could do it. This is a free and open source project and you are welcome to alter the software however you like. Or you could hire someone to. It might cost less than you expect. We'd also be interested in seeing your code and incorporating your possibly awesome ideas so consider forking the project here on github.
 
 I hired someone on [vworker.com](http://vworker.com). You could try that.
-
-### Q: Hey, I am trying to make a project using your program. I was wondering how I would make the program so when it opens, it automatically starts the timer blocking websites?
-
-See the previous answer.
-
-### Q: An auto block function set to an inputted time to start would definitely add value to this application. Hopefully we may see that in a future update?
-
-See the previous answer.
-
-### Q: Hi, just wondering if you could explain in the SelfControl app, what is an Interval? And what is its purpose?
-
-### Q: Hi, the SelfControl does not seem to work with OSX 10.9.5, can you update the software?
