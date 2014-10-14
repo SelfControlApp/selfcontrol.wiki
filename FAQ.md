@@ -1,8 +1,6 @@
 ### Q: Are you planning on making a Windows, Linux, or iOS version?
 
-No.
-
-But the source code is free and others have. 
+No. But the source code is free and others have. 
 
 Try these for Windows:
 
@@ -15,21 +13,13 @@ There's also a Linux version:
 
 **iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
 
-### Q: How do I block twitter?
+### Q: How do I block a website?
 
-You would add http://twitter.com to your block list, which would prevent you from accessing the twitter website.
-
-And adding http://api.twitter.com would prevent your twitter application from connecting.
-
-These URLs may change, but this should get you started.
-
-For whitelisting (meaning blocking everything but a certain site) users reported that adding `:443` to the urls for applications like dropbox, spotify, and google drive has allowed those apps to continue accessing the internet.
+To block Facebook, you would add facebook.com to your block list. Sometimes websites have different domains for different functions, and you may need to block all of them to get it working fully.
 
 ### Q: Are there any other instructions? 
 
-No. 
-
-Hopefully you don't need them. But [TheNextWeb wrote some basic instructions with pictures](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
+Choose **Help --> Get Started** from the menu bar in SelfControl to see a quick tutorial. If you want pictures (although outdated), see this article from [TheNextWeb](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
 
 ###
 
