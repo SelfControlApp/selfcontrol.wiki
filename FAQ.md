@@ -45,6 +45,14 @@ Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0
 
 **If you're using an older version of SelfControl,** fill out the form *under* **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time. Then **upgrade to 2.0** so you don't have to keep bugging Steve!
 
+##### Follow up Q: Ok, I downloaded the SelfControl Killer Application you sent me, but it says "Can not be opened because its author is an unidentified developer" what do I do?
+
+The problem you mention is not a problem with the program, but a setting in OS X. You can learn more and solve it by searching the web [like this](https://duckduckgo.com/?q=can+not+be+opened+because+its+author+is+an+unidentified+developer). Good luck!
+
+##### Follow up Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
+
+Change the time of the block and add something to the blacklist, then try again.
+
 ### Q: Can I make the block time or intervals longer?
 
 Yes, and you can learn about it here [[Tweaking Max Block Length and Block Length Interval]].
@@ -70,14 +78,6 @@ First, try:
 2. Clearing your cache
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
-
-##### Follow up Q: Ok, I downloaded the SelfControl Killer Application you sent me, but it says "Can not be opened because its author is an unidentified developer" what do I do?
-
-The problem you mention is not a problem with the program, but a setting in OS X. You can learn more and solve it by searching the web [like this](https://duckduckgo.com/?q=can+not+be+opened+because+its+author+is+an+unidentified+developer). Good luck!
-
-##### Follow up Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
-
-Change the time of the block and add something to the blacklist, then try again.
 
 ### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
 
