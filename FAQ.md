@@ -43,15 +43,7 @@ We don't know what you did or why you would do follow instructions found on the 
 
 Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually!
 
-**If you're using an older version of SelfControl,** fill out the form *under* **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time. Then **upgrade to 2.0** so you don't have to keep bugging Steve!
-
-##### Follow up Q: Ok, I downloaded the SelfControl Killer Application you sent me, but it says "Can not be opened because its author is an unidentified developer" what do I do?
-
-The problem you mention is not a problem with the program, but a setting in OS X. You can learn more and solve it by searching the web [like this](https://duckduckgo.com/?q=can+not+be+opened+because+its+author+is+an+unidentified+developer). Good luck!
-
-##### Follow up Q: Ok, I ran the SelfControl Killer Application you sent me, but now I can't do a new block!
-
-Change the time of the block and add something to the blacklist, then try again.
+If you are running a pre-2.0 release of SelfControl, [follow these instructions](https://github.com/SelfControlApp/selfcontrol/wiki/Fixing-the-SelfControl-00:00-bug-on-versions-prior-to-SelfControl-2.0), then upgrade.
 
 ### Q: Can I make the block time or intervals longer?
 
@@ -116,5 +108,3 @@ Yes.
 No.
 
 BUT hey, you could do it. This is a free and open source project and you are welcome to alter the software however you like. Or you could hire someone to. It might cost less than you expect. We'd also be interested in seeing your code and incorporating your possibly awesome ideas so consider forking the project here on github.
-
-I hired someone on [vworker.com](http://vworker.com). You could try that.
