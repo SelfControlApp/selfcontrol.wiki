@@ -21,15 +21,9 @@ To block Facebook, you would add facebook.com to your block list. Sometimes webs
 
 Choose **Help --> Get Started** from the menu bar in SelfControl to see a quick tutorial. If you want pictures (although outdated), see this article from [TheNextWeb](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
 
-###
-
 ### Q: How do I disable SelfControl once it has started?
 
-You can't.  
-
-That's the idea.  
-
-Just wait.
+You can't. That's the idea. Just wait.
 
 **"But, but but..."** you say.
 
@@ -39,7 +33,7 @@ The timer will run out and the internet will come back again. In the meantime, y
 
 ##### Q: I deleted the application, will that do anything?
 
-No.
+No. (Except maybe cause problems with the block disappearing at the proper time. Don't do it!)
 
 ##### Q: I did some stuff with the terminal that I read on a cool tech site, but it didn't work, what do I do now?
 
