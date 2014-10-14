@@ -39,6 +39,12 @@ No. (Except maybe cause problems with the block disappearing at the proper time.
 
 We don't know what you did or why you would do follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
 
+### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
+
+Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually!
+
+**If you're using an older version of SelfControl,** fill out the form *under* **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time. Then **upgrade to 2.0** so you don't have to keep bugging Steve!
+
 ### Q: Can I make the block time or intervals longer?
 
 Yes, and you can learn about it here [[Tweaking Max Block Length and Block Length Interval]].
@@ -64,16 +70,6 @@ First, try:
 2. Clearing your cache
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
-
-### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
-
-Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually!
-
-**If you're using an older version of SelfControl, follow the below instructions and then upgrade to 2.0 for next time!**
-
-Fill out the form *under* **SelfControl 00:00 Bug** on [visitsteve.com/contact](http://visitsteve.com/contact) and you'll get a fix in no time.
-
-In the meantime: chill out, take some deep breaths, and get some perspective. People lived without the internet before and you're going to make it through this.
 
 ##### Follow up Q: Ok, I downloaded the SelfControl Killer Application you sent me, but it says "Can not be opened because its author is an unidentified developer" what do I do?
 
