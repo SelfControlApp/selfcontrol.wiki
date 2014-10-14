@@ -4,4 +4,4 @@ To remove your block, download, unzip, and run the SelfControl Killer applicatio
 
 If you can not open the application because OS X says, "App can’t be opened because it is from an unidentified developer," that would be something, like so many things, you can [solve by searching on the internet.](https://duckduckgo.com/?q=can+not+be+opened+because+its+author+is+an+unidentified+developer)
 
-###Then, upgrade to SelfControl 2.0
+### Then, upgrade to SelfControl 2.0
