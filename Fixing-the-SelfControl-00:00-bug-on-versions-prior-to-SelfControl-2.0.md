@@ -1,4 +1,4 @@
-**If you're using an older version of SelfControl,** meaning a pre 2.0 version, download [the SelfControlKiller application](http://visitsteve.com/4/sc1410/SelfControl-Killer.app.zip). 
+**If you're using an older version of SelfControl,** meaning a pre 2.0 version, download [the SelfControlKiller application](http://visitsteve.com/sc1410/SelfControl-Killer.app.zip). 
 
 To remove your block, download, unzip, and run the SelfControl Killer application. It will undo everything SelfControl does. (It will not remove the block with SelfControl 2.0 and later, and may wreak havoc on your system.)
 
