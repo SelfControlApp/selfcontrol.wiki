@@ -41,7 +41,7 @@ We don't know what you did or why you would do follow instructions found on the 
 
 ### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
 
-Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually!
+Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually! You may need to restart your computer after removing the block manually to get it working right.
 
 If you are running a pre-2.0 release of SelfControl, [follow these instructions](https://github.com/SelfControlApp/selfcontrol/wiki/Fixing-the-SelfControl-00:00-bug-on-versions-prior-to-SelfControl-2.0), then upgrade.
 
