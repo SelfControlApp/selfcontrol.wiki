@@ -101,7 +101,7 @@ You sure can! Check out [[Running SelfControl from the Terminal]] for details. A
 
 ### Q: Can I edit my black/white list once i have started SelfControl?
 
-Yes.
+No. And that's the point, so think before you act.
 
 ### Q: Can you add ________ feature that is really important to me?
 
