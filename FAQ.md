@@ -35,10 +35,6 @@ The timer will run out and the internet will come back again. In the meantime, y
 
 No. (Except maybe cause problems with the block disappearing at the proper time. Don't do it!)
 
-##### Q: I upgraded my Mac while SelfControl was running, and now it's stuck blocking my websites. HELP ME!
-
-That's not a question, but I'll help you anyway. First, download the latest version of SelfControl from selfcontrolapp.com (replacing your older version). Then open it, and the timer should read 00:00 (assuming the block should be over). Leave that timer window open for 10 seconds, and the "Add to Blocklist" button will change to "Stuck? Stop block manually." Use that to remove your block.
-
 ##### Q: I did some stuff with the terminal that I read on a cool tech site, but it didn't work, what do I do now?
 
 We don't know what you did or why you would do follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
@@ -48,6 +44,10 @@ We don't know what you did or why you would do follow instructions found on the 
 Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0, just wait ten seconds at 00:00, and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually! *You may need to restart your computer after removing the block manually to get it working right.*
 
 If you are running a pre-2.0 release of SelfControl, [follow these instructions](https://github.com/SelfControlApp/selfcontrol/wiki/Fixing-the-SelfControl-00:00-bug-on-versions-prior-to-SelfControl-2.0), then upgrade.
+
+### Q: I upgraded my Mac while SelfControl was running, and now it's stuck blocking my websites. HELP ME!
+
+That's not a question, but I'll help you anyway. First, download the latest version of SelfControl from selfcontrolapp.com (replacing your older version). Then open it, and the timer should read 00:00 (assuming the block should be over). Leave that timer window open for 10 seconds, and the "Add to Blocklist" button will change to "Stuck? Stop block manually." Use that to remove your block.
 
 ### Q: Can I make the block time or intervals longer?
 
