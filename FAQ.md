@@ -37,7 +37,7 @@ No. (Except maybe cause problems with the block disappearing at the proper time.
 
 ##### Q: I did some stuff with the terminal that I read on a cool tech site, but it didn't work, what do I do now?
 
-We don't know what you did or why you would do follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
+We don't know what you did or why you would follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
 
 ### Q: SelfControl's timer is at 00:00 and I can't start a new block. And I'm freaking out!!!
 
