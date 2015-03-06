@@ -13,6 +13,12 @@ defaults write org.eyebeam.SelfControl MaxBlockLength -int 43200
 defaults write org.eyebeam.SelfControl BlockLengthInterval -int 1440
 ```
 
+If you mess something up, use this Terminal command (while SelfControl is closed) to reset these settings:
+
+```tcsh
+defaults delete org.eyebeam.SelfControl
+```
+
 ***
 
 ## Automate with an AppleScript
