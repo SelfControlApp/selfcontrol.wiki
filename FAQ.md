@@ -4,7 +4,7 @@ No. But the source code is free and others have.
 
 Try these for Windows:
 
-* [SelfRestraint](http://parker.kuivi.la/projects/selfrestraint.html) - GPL and based on SelfControl
+* [SelfRestraint](https://github.com/ParkerK/selfrestraint/) - GPL and based on SelfControl
 * [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
 
 There's also a Linux version:
