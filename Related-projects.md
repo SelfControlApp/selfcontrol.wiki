@@ -12,7 +12,7 @@ may be of interest.
     and more (but you can disable it) by Rocket Software. Free to try,
     then costs, and not open source.
 -   [RescueTime][] scheduled, timetracker, etc. Free plan, but full
-    features are \$/mo. Not open source.
+    features are $9/mo. Not open source.
 -   [FlexTime][] - a versatile timer for repetitive activities
 -   Oh, and [Add-Art][] - a web browser plugin that replaces advertising
     with art. (I worked on this too)
