@@ -1,4 +1,4 @@
-[[http://visitsteve.com/wp-content/uploads/2009/03/selfcontrol-window.png]]
+[[https://raw.githubusercontent.com/SelfControlApp/selfcontrolapp.github.io/master/img/apple-touch-icon-114-precomposed.png]]
 
 Is email a distraction? SelfControl is an OS X application which blocks access to mail servers and websites for a predetermined period of time. It can not be undone by the app or by a restart – you must wait for the timer to run out.
 
