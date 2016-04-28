@@ -7,6 +7,7 @@ Is email a distraction? SelfControl is an OS X application which blocks access t
 For more info, see our [[website|http://selfcontrolapp.com]]
 
 * Frequently Asked Questions: [[FAQ]]
+* [Automate SelfControl with this script](https://github.com/andreasgrill/auto-selfcontrol)
 * Change intervals and Max block time by [[Tweaking Max Block Length and Block Length Interval]]
 * [[Building SelfControl]] from source
 * [[Related Projects]]
