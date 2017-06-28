@@ -45,6 +45,12 @@ Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0
 
 If you are running a pre-2.0 release of SelfControl, [follow these instructions](https://github.com/SelfControlApp/selfcontrol/wiki/Fixing-the-SelfControl-00:00-bug-on-versions-prior-to-SelfControl-2.0), then upgrade.
 
+### Q: Is SelfControl compatible with VPNs?
+
+No, SelfControl will not block websites properly if you're using a VPN. This is not technically feasible, unfortunately.
+
+**If you are using a "partial VPN" like Junos Pulse Secure or Cisco AnyConnect to connect to corporate/university servers, please ensure it is disconnected while SelfControl runs.** These applications have a tendency to save your networking state when they connect and restore to that state when they disconnect - so if you turn them on while SelfControl's running, and turn them off after it finishes, your block will "mysteriously" come back.
+
 ### Q: I upgraded my Mac while SelfControl was running, and now it's stuck blocking my websites. HELP ME!
 
 That's not a question, but I'll help you anyway. First, download the latest version of SelfControl from selfcontrolapp.com (replacing your older version). Then open it, and the timer should read 00:00 (assuming the block should be over). Leave that timer window open for 10 seconds, and the "Add to Blocklist" button will change to "Stuck? Stop block manually." Use that to remove your block.
