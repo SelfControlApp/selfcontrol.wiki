@@ -76,8 +76,9 @@ If that doesn't work, set the timer for 1 minute, do another block, and try agai
 
 First, try:
 
-1. Refreshing the page. 
+1. Refreshing the page
 2. Clearing your cache
+3. Restarting your browser
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
 
