@@ -121,3 +121,5 @@ No.
 BUT hey, you could do it. This is a free and open source project and you are welcome to alter the software however you like. Or you could hire someone to. It might cost less than you expect. We'd also be interested in seeing your code and incorporating your possibly awesome ideas so consider forking the project here on github.
 
 ### Q: I recently upgraded my mac operating system. Now I am running on mac os high sierra beta and the self control app wont work. Whenever i press start, it comes with Error -104. Could you please tell me how to fix this?
+
+### Q: How does self-control work, technically? Hosts file? 
