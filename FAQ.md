@@ -7,9 +7,9 @@ Try these for Windows:
 * [SelfRestraint](https://github.com/ParkerK/selfrestraint/) - GPL and based on SelfControl
 * [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
 
-There's also a Linux version:
+Try this for Linux:
 
-* [SelfControl for Linux](http://svn.jklmnop.net/projects/SelfControl.html)
+* [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blacklists/whitelists of domains and/or specific URLs.
 
 **iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
 
