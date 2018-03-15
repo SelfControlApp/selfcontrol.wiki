@@ -1,6 +1,7 @@
 **Related projects you might enjoy**. Mostly made by other people, but
 may be of interest.
 
+-   [Chomper][] - Command-line tool which allows you to create blacklists/whitelists of domains and/or specific URLs. GPL, and currently only for Linux.
 -   [Freedom][] - block all internet access for set periods of time. by
     Fred Stutzman - Free but not open source.
 -   [ColdTurkey][] - blocks access to distracting sites - for Windows OS
@@ -18,6 +19,7 @@ may be of interest.
     with art. (I worked on this too)
 
   [Freedom]: http://www.ibiblio.org/fred/freedom/
+  [Chomper]: https://github.com/aniketpanjwani/chomper
   [ColdTurkey]: http://getcoldturkey.com "Get Cold Turkey"
   [Spirited Away]: http://www.macupdate.com/info.php/id/15844
   [Vitamin-R]: http://www.publicspace.net/Vitamin-R/
