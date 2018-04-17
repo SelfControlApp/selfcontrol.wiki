@@ -1,4 +1,4 @@
-SelfControl was originally written in English, but today it's available in 11 languages! The translations were performed by these fine ladies and gentlemen:
+SelfControl was originally written in English, but today it's available in 12 languages! The translations were performed by these fine ladies and gentlemen:
 
 **Spanish:** Cynthia Lawson  
 **German:** Lukas Bestle  
@@ -10,3 +10,4 @@ SelfControl was originally written in English, but today it's available in 11 la
 **Portuguese (Brazilian):** @ataliba  
 **Chinese:** Tian Zheng and @laihj  
 **Farsi (Persian):** Paymon Menhadji (@paymon23)
+**Danish:** Helmuth Mikkelson
