@@ -24,3 +24,7 @@ defaults delete org.eyebeam.SelfControl
 ## Automate with an AppleScript
 
 Karl James Pestka wrote an AppleScript to automate SelfControl. Information on it is on [macosxhints.com](http://hints.macworld.com/article.php?story=20100801214648362).
+
+## Automate with Python Script
+
+Andreas Grill wrote a "small utility to schedule start and stop times of SelfControl" and [it's available on github](https://github.com/andreasgrill/auto-selfcontrol).
