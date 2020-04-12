@@ -9,5 +9,5 @@ SelfControl was originally written in English, but today it's available in 12 la
 **Turkish:** Kivanc Yazan (@kyzn)  
 **Portuguese (Brazilian):** @ataliba  
 **Chinese:** Tian Zheng and @laihj  
-**Farsi (Persian):** Paymon Menhadji (@paymon23)
-**Danish:** Helmuth Mikkelson
+**Farsi (Persian):** Paymon Menhadji (@paymon23)  
+**Danish:** Helmuth Mikkelson  
