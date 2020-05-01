@@ -1,1 +1,1 @@
-anybody can edit this footer ok
+anybody can edit this footer ok. But why?
