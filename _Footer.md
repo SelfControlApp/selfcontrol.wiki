@@ -1,1 +1,1 @@
-anybody can edit this footer ok. But why?
+anybody can edit this footer ok. But why? Because it's fun :D
