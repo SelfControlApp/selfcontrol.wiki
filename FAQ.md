@@ -51,6 +51,17 @@ No, SelfControl will not block websites properly if you're using a VPN. This is 
 
 **If you are using a "partial VPN" like Junos Pulse Secure or Cisco AnyConnect to connect to corporate/university servers, please ensure it is disconnected while SelfControl runs.** These applications have a tendency to save your networking state when they connect and restore to that state when they disconnect - so if you turn them on while SelfControl's running, and turn them off after it finishes, your block will "mysteriously" come back.
 
+### Q: Why isn't my SelfControl block working in Firefox?
+
+In the latest versions of Firefox (starting in 2020), the "DNS over HTTPS" (DoH) feature is enabled by default. Unfortunately, this can make SelfControl blocks unreliable or fail entirely. To fix this, follow these instructions to disable that feature.
+
+1. Open the Firefox preferences (use the menu Firefox --> Preferences)
+2. Scroll down to Network Settings at the very bottom
+3. Click the Settings button under the Network Settings heading to open the Connection Settings popup
+4. Uncheck the Enable DNS over HTTPS box at the bottom of the popup
+5. Click OK to save the setting
+6. Quit and restart Firefox
+
 ### Q: I upgraded my Mac while SelfControl was running, and now it's stuck blocking my websites. HELP ME!
 
 That's not a question, but I'll help you anyway. First, download the latest version of SelfControl from selfcontrolapp.com (replacing your older version). Then open it, and the timer should read 00:00 (assuming the block should be over). Leave that timer window open for 10 seconds, and the "Add to Blocklist" button will change to "Stuck? Stop block manually." Use that to remove your block.
