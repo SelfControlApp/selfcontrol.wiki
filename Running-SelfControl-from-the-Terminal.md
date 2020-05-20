@@ -10,12 +10,16 @@ In some cases, you may want to start a SelfControl block from the command line. 
 
 ## --is-running
 
+Checks if a block is currently running.
+
 **Returns:** `YES` if a SelfControl block is currently running, `NO` otherwise
 
 **Example:** ```$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --is-running
 2020-05-20 11:39:08.037 org.eyebeam.SelfControl[1806:3220904] NO```
 
 ## --install
+
+Starts a new block.
 
 **Arguments:**
 1. Path to saved SelfControl blocklist (use File --> Save Blocklist to generate)
@@ -31,7 +35,9 @@ Checks whether the block is finished, and removes it if so. _This is run automat
 
 ## --print-settings
 
-**Returns:** printout of the SelfControl secured settings (for debug purposes)
+Prints out settings from SelfControl's secured setting system (for debug purposes only)
+
+**Returns:** printout of the SelfControl secured settings
 
 **Example:** ```sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --print-settings
 2020-05-20 11:51:42.652 org.eyebeam.SelfControl[2099:3232812]  - Printing SelfControl secured settings for debug: -
@@ -56,12 +62,7 @@ Checks whether the block is finished, and removes it if so. _This is run automat
 
 ## --version
 
-**Returns:** version string for this helper tool
-
-Example: ```$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --version
-2020-05-20 11:39:08.037 org.eyebeam.SelfControl[1806:3220904] 3.0```
-
-## --version
+Checks the version of the helper tool.
 
 **Returns:** version string for this helper tool
 
