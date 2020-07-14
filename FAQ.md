@@ -9,7 +9,7 @@ Try these for Windows:
 
 Try this for Linux:
 
-* [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blacklists/whitelists of domains and/or specific URLs.
+* [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blocklists/allowlists of domains and/or specific URLs.
 
 **iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
 
@@ -105,13 +105,13 @@ This is usually because you have nothing on your blocklist and/or the timer is s
 
 Yes. using :port or *:port notation, gives some flexibility. For example, if you wanted to run torrents and do nothing else, the following steps might help:
 
-1. Set as a whitelist
+1. Set as an allowlist
 1. Add an entry for *:6881, or whatever port number your client is set to use (check your settings).
 1. Add entries for the trackers you use, for example to allow The Pirate Bay you would add tracker.thepiratebay.org:80.
-1. Add any other things you want to whitelist.
+1. Add any other things you want to allowlist
 1. Start! You can use File—> Save to save blocklists for easy loading later.
 
-### Q: Can I save my blacklists and whitelists?
+### Q: Can I save my blocklists and allowlists?
 
 Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
 
