@@ -68,7 +68,7 @@ That's not a question, but I'll help you anyway. First, download the latest vers
 
 ### Q: Can I make the block time or intervals longer?
 
-Yes, and you can learn about it here [[Tweaking Max Block Length and Block Length Interval]].
+Yes, and you can learn about it here [[Running blocks longer than 24 hours]].
 
 ### Q: Other sites I didn't list are getting blocked, why?
 
