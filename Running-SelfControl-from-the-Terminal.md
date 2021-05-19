@@ -1,79 +1,80 @@
+### These instructions apply to SelfControl versions 4.x only. If you're running version 3.0.3 or earlier, follow the instructions on [this page](https://github.com/SelfControlApp/selfcontrol/wiki/Running-SelfControl-from-the-Terminal-%28Version-3.x%29/_edit).
+
 In some cases, you may want to start a SelfControl block from the command line. This can make it much easier for advanced users to script their SelfControl blocks. This article explains how you can start SelfControl from the command line. **If you're not familiar with the command line, this article is not for you.** These instructions assume SelfControl is installed in your Applications folder.
 
 # General usage notes
 
-1. The SelfControl helper command-line tool is located inside the SelfControl.app bundle: `SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl`
-2. When a block is started, the command-line tool is copied to `/Library/PrivilegedHelperTools/org.eyebeam.SelfControl`. Note that this copy of the helper tool may be a different version than the SelfControl app's version.
-3. The helper tool must be run as root (i.e. `sudo`) and the first argument must be the UID of the current user (i.e. ` $(id -u $(whoami))`).
+1. The SelfControl helper command-line tool is located inside the SelfControl.app bundle: `SelfControl.app/Contents/MacOS/selfcontrol-cli`
+2. If you run the `selfcontrol-cli` binary with no arguments, it will display some usage information and valid commands.
+3. The helper tool may be run with user-level permissions (in which case it will prompt for system admin credentials to start a block), OR it can be run as root (i.e. `sudo`) non-interactively. If run as root, the `--uid` argument must be set to the controlling user's UID so SelfControl knows whose settings to read, e.g. `--uid 501`.
+4. The general usage format for `selfcontrol-cli` is `selfcontrol-cli [--uid <controlling user ID>] <command> [<args>]`
 
 # Commands
 
-## --is-running
+## start
 
-Checks if a block is currently running.
+Starts a SelfControl block
 
-**Returns:** `YES` if a SelfControl block is currently running, `NO` otherwise
+### Arguments
 
-**Example:**
 ```
-$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --is-running
-2020-05-20 11:39:08.037 org.eyebeam.SelfControl[1806:3220904] NO
+--blocklist <path to saved blocklist file>
+--enddate <specified end date for block in ISO8601 format>
+--settings <other block settings in JSON format>
 ```
 
-## --install
-
-Starts a new block.
-
-**Arguments:**
-1. Path to saved SelfControl blocklist (use File --> Save Blocklist to generate)
-2. Block _ending_ date in ISO 8601 format
-
-**Example:** `$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --install /path/to/saved/blocklist.selfcontrol 2020-04-28T08:49:58.157+0000`
-
-## --checkup
-
-Checks whether the block is finished, and removes it if so. _This is run automatically on a regular interval, and should not generally need to be run manually._
-
-**Example:** `$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --checkup`
-
-## --print-settings
-
-Prints out settings from SelfControl's secured setting system (for debug purposes only)
-
-**Returns:** printout of the SelfControl secured settings
-
-**Example:**
+### Example
 ```
-sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --print-settings
-2020-05-20 11:51:42.652 org.eyebeam.SelfControl[2099:3232812]  - Printing SelfControl secured settings for debug: -
-2020-05-20 11:51:42.659 org.eyebeam.SelfControl[2099:3232812] {
+$ /Applications/SelfControl.app/Contents/MacOS/selfcontrol-cli start --blocklist /path/to/blocklist.selfcontrol --enddate 2021-02-12T06:53:00Z
+# < buncha log spam we should probably get rid of >
+2021-05-18 23:27:16.300 selfcontrol-cli[56404:5605405] INFO: Block successfully added.
+```
+
+## is-running
+
+Prints YES if a SelfControl block is currently running, or NO otherwise
+
+### Example
+```
+$ /Applications/SelfControl.app/Contents/MacOS/selfcontrol-cli is-running
+2021-05-18 23:32:24.597 selfcontrol-cli[56695:5611142] YES
+```
+
+## print-settings
+
+Prints the SelfControl settings being used for the active block (for debug purposes)
+
+### Example
+```
+$ /Applications/SelfControl.app/Contents/MacOS/selfcontrol-cli print-settings
+2021-05-18 23:32:30.545 selfcontrol-cli[56705:5611198]  - Printing SelfControl secured settings for debug: -
+2021-05-18 23:32:30.547 selfcontrol-cli[56705:5611198] {
+    ActiveBlockAsWhitelist = 0;
+    ActiveBlocklist =     (
+        "facebook.com",
+        "twitter.com"
+    );
     AllowLocalNetworks = 1;
-    BlockAsWhitelist = 0;
-    BlockEndDate = "0001-01-01 00:00:00 +0000";
-    BlockIsRunning = 0;
+    BlockEndDate = "2021-05-19 07:30:00 +0000";
+    BlockIsRunning = 1;
     BlockSound = 5;
     BlockSoundShouldPlay = 0;
-    Blocklist =     (
-        "facebook.com",
-        "youtube.com"
-    );
     ClearCaches = 1;
+    EnableErrorReporting = 1;
     EvaluateCommonSubdomains = 1;
     IncludeLinkedDomains = 1;
-    LastSettingsUpdate = "2020-05-15 21:50:49 +0000";
-    SettingsVersionNumber = 12;
+    LastSettingsUpdate = "2021-05-19 06:27:06 +0000";
+    SettingsVersionNumber = 26;
     TamperingDetected = 0;
 }
 ```
 
-## --version
+## version
 
-Checks the version of the helper tool.
+Prints the version of the SelfControl CLI tool
 
-**Returns:** version string for this helper tool
-
-**Example:**
+### Example
 ```
-$ sudo /Applications/SelfControl.app/Contents/MacOS/org.eyebeam.SelfControl $(id -u $(whoami)) --version
-2020-05-20 11:39:08.037 org.eyebeam.SelfControl[1806:3220904] 3.0
+$ /Applications/SelfControl.app/Contents/MacOS/selfcontrol-cli version
+2021-05-18 23:35:34.335 selfcontrol-cli[56760:5614012] 3.9.10
 ```
