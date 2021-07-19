@@ -35,7 +35,6 @@ If that didn't work, restart your computer after clearing the block manually. If
 - When was the block supposed to end?
 - What does SelfControl show when you open it right now?
 - Are websites actually still blocked (you can't access them in your browser)?
-- What happened when you tried to remove the block manually using the built-in button?
 - Are you using a VPN/proxy (including partial VPN like Cisco AnyConnect or Junos Pulse)? Any other special system configuration?
 
 <br>
