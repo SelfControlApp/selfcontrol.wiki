@@ -23,7 +23,7 @@ If that didn't work, restart your computer after clearing the block manually. If
 
 ## SelfControl doesn't show a block running, but sites are still blocked
 
-0. Make sure there's nothing else that would be blocking the site (e.g. corporate firewall), and make sure the site is accessible from the device and isn't just down everywhere or inaccessible from your network.
+0. Make sure there's nothing else that would be blocking the site (e.g. corporate firewall), and make sure the site is accessible from another device (it isn't just down everywhere or inaccessible from your network).
 
 1. Clear your browser caches, then restart your computer (this is the most common fix for this issue).
 
