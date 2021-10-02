@@ -93,6 +93,21 @@ First, try:
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
 
+### Q: How do I uninstall SelfControl?
+
+**First, wait for your current running block to expire.** This is critical: you cannot uninstall SelfControl while a block is running, and you cannot stop the block early. You just have to wait.
+
+After the block has ended, just quit the SelfControl app and drag it to the trash, and you're done.
+
+#### Wait, doesn't this leave some traces of SelfControl on my laptop?
+
+Technically, yes, but I promise it really doesn't matter. It leaves a few small settings files that don't do anything. If you really feel the need to clear them, you can run the following commands in Terminal:
+
+```
+sudo find -E /usr/local/etc -regex '.*\/\.[a-z0-9]{40}\.plist' -delete -print
+defaults delete org.eyebeam.SelfControl
+sudo rm /etc/SelfControl.lock
+```
 ### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
 
 This seems to be an issue with Firefox, mainly. Clear your browser cache, restart your browser, and your problem should go away.
