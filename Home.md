@@ -1,12 +1,13 @@
 [[https://raw.githubusercontent.com/SelfControlApp/selfcontrolapp.github.io/master/img/apple-touch-icon-114-precomposed.png]]
 
-Is email a distraction? SelfControl is an OS X application which blocks access to mail servers and websites for a predetermined period of time. It can not be undone by the app or by a restart – you must wait for the timer to run out.
+SelfControl is a free and open-source application for macOS that lets you block **your own** access to distracting websites, your mail servers, or anything else on the Internet. Just set a period of time to block for, add sites to your blocklist, and click "Start." Until that timer expires, you will be unable to access those sites—even if you restart your computer or delete the application.
 
-For more info and to download SelfControl, see our [[website|http://selfcontrolapp.com]]
+To download SelfControl, go to [[selfcontrolapp.com|http://selfcontrolapp.com]]
 
-* Frequently Asked Questions: [[FAQ]]
-* [Automate SelfControl with this script](https://github.com/andreasgrill/auto-selfcontrol)
+This is a wiki with extra information about SelfControl. Some good pages to start on:
+
+* [[Support Hub|SelfControl Support Hub]]
+* [[Frequently Asked Questions (FAQ)|FAQ]]
 * [[Building SelfControl]] from source
-* [[Related Projects]]
 
-SelfControl is an Free and Open Source project. If you want it to work "better" or differently (like work on [[Linux!|http://svn.jklmnop.net/projects/SelfControl.html]] or [[windows|https://github.com/ParkerK/selfrestraint/]]), you are free to make those changes or hire someone to do so. We will be happy to include your code.
+SelfControl is a free and open-source project, licensed under the GPL. It's maintained on volunteer hours; there is no professional staff or organization maintaining SelfControl. Contributions from others are always welcome!
