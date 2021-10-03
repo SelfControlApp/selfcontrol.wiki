@@ -2,7 +2,7 @@
 
 SelfControl is a free and open-source application for macOS that lets you block **your own** access to distracting websites, your mail servers, or anything else on the Internet. Just set a period of time to block for, add sites to your blocklist, and click "Start." Until that timer expires, you will be unable to access those sites — even if you restart your computer or delete the application. You can download SelfControl at [selfcontrolapp.com](https://selfcontrolapp.com/).
 
-### Q: I’m having an issue with SelfControl, can you please help me? (It’s urgent!!!)
+### Q: I’m having an issue with SelfControl, can you help me? (It’s urgent!!!)
 
 Hopefully! To get started, go to our [Support Hub](https://github.com/SelfControlApp/selfcontrol/wiki/SelfControl-Support-Hub) and find the point that best suits your problem, then follow the instructions listed for help.
 
@@ -51,7 +51,7 @@ And for Linux:
 
 **iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
 
-### Q: SelfControl's timer is at "Finishing" and I can't start a new block. And I'm freaking out!!!
+### Q: SelfControl's timer is at "Finishing" and I can't access my websites. And I'm freaking out!!!
 
 Hm, you didn’t follow that Support Hub link above, did you? :) [Go here for instructions to help you remove your block.](https://github.com/SelfControlApp/selfcontrol/wiki/Help!-SelfControl-is-still-blocking-sites-even-after-the-block-should-have-ended!)
 
@@ -67,6 +67,9 @@ SelfControl will block all sites that run on the same servers or domain names as
 
 Yes, but we hide that functionality because it's really easy to screw up longer blocks. You will start your 134-day block and then realize on day 3 that you accidentally blocked something critical, and then panic, and email me, and it will take me 23 days just to reply to you and it won't be fun for either of us. But if you really want to, [see here for instructions on how to make this happen](https://github.com/SelfControlApp/selfcontrol/wiki/Running-blocks-longer-than-24-hours).
 
+### Q: Is there a way to schedule blocks for the future, or on a recurring schedule?
+
+No, there isn't, but it is a top feature request so perhaps it'll happen someday. In the meantime, tech-savvy users comfortable with the command line can [check out Andreas Grill's third-party auto-selfcontrol extension](https://github.com/andreasgrill/auto-selfcontrol), which allows scheduling of SelfControl blocks.
 
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
@@ -102,6 +105,7 @@ sudo find -E /usr/local/etc -regex '.*\/\.[a-z0-9]{40}\.plist' -delete -print
 defaults delete org.eyebeam.SelfControl
 sudo rm /etc/SelfControl.lock
 ```
+
 ### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
 
 This seems to be an issue with Firefox, mainly. Clear your browser cache, restart your browser, and your problem should go away.
@@ -130,12 +134,14 @@ Maybe you could even post the file on your website to share. Unless it's embarra
 
 You sure can! Check out [[Running SelfControl from the Terminal]] for details. Advanced users can use the CLI to write scripts that make SelfControl do what they want.
 
-### Q: Can I edit my black/white list once i have started SelfControl?
-
-No. And that's the point, so think before you act.
-
 ### Q: Can you add ________ feature that is really important to me?
 
-No.
+Probably not in the near future. But it might still be a great idea!
 
-BUT hey, you could do it. This is a free and open source project and you are welcome to alter the software however you like. Or you could hire someone to. It might cost less than you expect. We'd also be interested in seeing your code and incorporating your possibly awesome ideas so consider forking the project here on GitHub.
+If you want to make a suggestion, first [search our Issues repository](https://github.com/SelfControlApp/selfcontrol/issues) to see if anyone has already suggested the same thing. If not, [file a new feature request](https://github.com/SelfControlApp/selfcontrol/issues/new?assignees=&labels=enhancement&template=---feature-request.md&title=).
+
+If you really want to make things happen, you can always do it yourself! This is a free and open-source project, and you're welcome to alter the software however you like (or hire someone to). We'd be interested in seeing your code, and if we like it we might bring it into SelfControl proper!
+
+### Q: I found a way to bypass SelfControl!
+
+Alas, nothing is truly invincible. We probably know about it already. Take this as a moment to practice your inner self control!
