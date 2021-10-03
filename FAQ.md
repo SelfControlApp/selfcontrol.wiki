@@ -1,25 +1,20 @@
-### Q: Are you planning on making a Windows, Linux, or iOS version?
+### Q: What is SelfControl?
 
-No. But the source code is free and others have. 
+SelfControl is a free and open-source application for macOS that lets you block **your own** access to distracting websites, your mail servers, or anything else on the Internet. Just set a period of time to block for, add sites to your blocklist, and click "Start." Until that timer expires, you will be unable to access those sites — even if you restart your computer or delete the application. You can download SelfControl at [selfcontrolapp.com](https://selfcontrolapp.com/).
 
-Try these for Windows:
+### Q: I’m having an issue with SelfControl, can you please help me? (It’s urgent!!!)
 
-* [SelfRestraint](https://github.com/ParkerK/selfrestraint/) - GPL and based on SelfControl
-* [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+Hopefully! To get started, go to our [Support Hub](https://github.com/SelfControlApp/selfcontrol/wiki/SelfControl-Support-Hub) and find the point that best suits your problem, then follow the instructions listed for help.
 
-Try this for Linux:
-
-* [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blocklists/allowlists of domains and/or specific URLs.
-
-**iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
+Do note that SelfControl is free software maintained as a volunteer project, almost entirely by one person (hi, [I’m Charlie](https://charliestigler.com)). I do try to reply to SelfControl-related issues/emails eventually, but if I’m having a busy period (or off on a long backpacking trip, etc) the reply time could be months. Please use the [Support Hub](https://github.com/SelfControlApp/selfcontrol/wiki/SelfControl-Support-Hub) and try to solve your own issue whenever possible!
 
 ### Q: How do I block a website?
 
-To block Facebook, you would add facebook.com to your block list. Sometimes websites have different domains for different functions, and you may need to block all of them to get it working fully.
+To block websites, just add their domain names to your SelfControl blocklist, then adjust the block duration and click Start. For example, to block Facebook, you would add `facebook.com` to your block list.
 
-### Q: Are there any other instructions? 
+Sometimes websites have different domains for different functions, and you may need to block all of them to get it working fully (e.g. to block Gmail, you'll need to block `mail.google.com`). On the other hand, sometimes a domain is used for multiple things and you need to be careful blocking it, e.g. blocking `google.com` may prevent access to many different Google services. Try a short block to make sure it's working as expected before starting a longer one!
 
-Choose **Help --> Get Started** from the menu bar in SelfControl to see a quick tutorial. If you want pictures (although outdated), see this article from [TheNextWeb](http://thenextweb.com/apps/2011/04/02/serenity-now-be-more-productive-with-selfcontrol-for-mac/).
+Choose **Help --> Get Started** from the menu bar in SelfControl to pull up a quick tutorial.
 
 ### Q: How do I disable SelfControl once it has started?
 
@@ -33,46 +28,45 @@ The timer will run out and the internet will come back again. In the meantime, y
 
 ##### Q: I deleted the application, will that do anything?
 
-No. (Except maybe cause problems with the block disappearing at the proper time. Don't do it!)
-
-##### Q: I did some stuff with the terminal that I read on a cool tech site, but it didn't work, what do I do now?
-
-We don't know what you did or why you would follow instructions found on the internet before reading this FAQ. Lesson learned right? Good luck!
-
-### Q: SelfControl's timer is at "Finishing" and I can't start a new block. And I'm freaking out!!!
-
-Sometimes SelfControl is unable to clear itself. If you're using SelfControl 2.0 or later, just wait ten seconds at Finishing (or 00:00), and a button labeled "Stuck? Stop block manually." will replace the "Add to Blocklist" button." Click it and remove your block manually! *You may need to restart your computer after removing the block manually to get it working right.*
-
-If you are running a pre-2.0 release of SelfControl, [follow these instructions](https://github.com/SelfControlApp/selfcontrol/wiki/Fixing-the-SelfControl-00:00-bug-on-versions-prior-to-SelfControl-2.0), then upgrade.
+No. Except maybe cause problems with the block ending at the proper time. Don't do it!
 
 ### Q: Is SelfControl compatible with VPNs?
 
 No, SelfControl will not block websites properly if you're using a VPN. This is not technically feasible, unfortunately.
 
-**If you are using a "partial VPN" like Junos Pulse Secure or Cisco AnyConnect to connect to corporate/university servers, please ensure it is disconnected while SelfControl runs.** These applications have a tendency to save your networking state when they connect and restore to that state when they disconnect - so if you turn them on while SelfControl's running, and turn them off after it finishes, your block will "mysteriously" come back.
+**If you are using a "partial VPN" like Junos Pulse Secure or Cisco AnyConnect to connect to corporate/university servers, please ensure it is disconnected while SelfControl runs.** These applications have a tendency to save your networking state when they connect and restore to that state when they disconnect - so if you turn them on while SelfControl's running, and turn them off after it finishes, your block may "mysteriously" come back.
+
+### Q: Are you planning on making a Windows, Linux, or iOS version?
+
+No. But the source code is free, and others have made similar applications.
+
+Some applications we're aware of for Windows:
+
+* [SelfRestraint](https://github.com/ParkerK/selfrestraint/) - GPL and based on SelfControl
+* [Cold Turkey](http://getcoldturkey.com/) that a nice guy made and seems to work.
+
+And for Linux:
+
+* [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blocklists/allowlists of domains and/or specific URLs.
+
+**iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
+
+### Q: SelfControl's timer is at "Finishing" and I can't start a new block. And I'm freaking out!!!
+
+Hm, you didn’t follow that Support Hub link above, did you? :) [Go here for instructions to help you remove your block.](https://github.com/SelfControlApp/selfcontrol/wiki/Help!-SelfControl-is-still-blocking-sites-even-after-the-block-should-have-ended!)
 
 ### Q: Why isn't my SelfControl block working in Firefox?
 
-In the latest versions of Firefox (starting in 2020), the "DNS over HTTPS" (DoH) feature is enabled by default. Unfortunately, this can make SelfControl blocks unreliable or fail entirely. To fix this, follow these instructions to disable that feature.
-
-1. Open the Firefox preferences (use the menu Firefox --> Preferences)
-2. Scroll down to Network Settings at the very bottom
-3. Click the Settings button under the Network Settings heading to open the Connection Settings popup
-4. Uncheck the Enable DNS over HTTPS box at the bottom of the popup
-5. Click OK to save the setting
-6. Quit and restart Firefox
-
-### Q: I upgraded my Mac while SelfControl was running, and now it's stuck blocking my websites. HELP ME!
-
-That's not a question, but I'll help you anyway. First, download the latest version of SelfControl from selfcontrolapp.com (replacing your older version). Then open it, and the timer should read 00:00 (assuming the block should be over). Leave that timer window open for 10 seconds, and the "Add to Blocklist" button will change to "Stuck? Stop block manually." Use that to remove your block.
-
-### Q: Can I make the block time or intervals longer?
-
-Yes, and you can learn about it here [[Running blocks longer than 24 hours]].
+In the latest versions of Firefox (starting in 2020), the "DNS over HTTPS" (DoH) feature is enabled by default. Unfortunately, this can make SelfControl blocks unreliable or fail entirely. To fix this, you need to quit and restart your Firefox browser after starting each block.
 
 ### Q: Other sites I didn't list are getting blocked, why?
 
-We block all sites that run on the same servers as a site on your block list. For some larger sites, this can be surprising.
+SelfControl will block all sites that run on the same servers or domain names as a site on your blocklist. For some larger sites, this can produce surprising behavior. **Test with a short block before running a long block, to avoid unpleasant surprises.**
+
+### Q: Is there a way to start blocks for longer than 24 hours?
+
+Yes, but we hide that functionality because it's really easy to screw up longer blocks. You will start your 134-day block and then realize on day 3 that you accidentally blocked something critical, and then panic, and email me, and it will take me 23 days just to reply to you and it won't be fun for either of us. But if you really want to, [see here for instructions on how to make this happen](https://github.com/SelfControlApp/selfcontrol/wiki/Running-blocks-longer-than-24-hours).
+
 
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
