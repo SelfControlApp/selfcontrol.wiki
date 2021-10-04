@@ -90,6 +90,10 @@ First, try:
 
 If that doesn't work, SelfControl blocks websites based on the machine the site is hosted at, not the actual website address.  Sometimes this won't work that well.  Try adding other subdomains of the website (e.g. new.facebook.com in addition to facebook.com).
 
+### Q: Can I update SelfControl while a block is running?
+
+No, this is not recommended. Please wait until your block is finished before installing a new version of SelfControl. Generally updating mid-block will not cause issues, but we can't guarantee this.
+
 ### Q: How do I uninstall SelfControl?
 
 **First, wait for your current running block to expire.** This is critical: you cannot uninstall SelfControl while a block is running, and you cannot stop the block early. You just have to wait.
@@ -109,10 +113,6 @@ sudo rm /etc/SelfControl.lock
 ### Q: Some websites are looking really weird/ugly after I started SelfControl! What do I do?
 
 This seems to be an issue with Firefox, mainly. Clear your browser cache, restart your browser, and your problem should go away.
-
-### Q: SelfControl says it is disabled, what do I do?
-
-This is usually because you have nothing on your blocklist and/or the timer is set to 0.
 
 ### Q: Can I specify ports instead of web addresses?
 
