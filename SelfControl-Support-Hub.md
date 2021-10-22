@@ -18,4 +18,4 @@ Do you need help with SelfControl, have a suggestion, or just need some info? Yo
 * **I have another problem not listed here**
 * * If it's a general question or request for ideas, [start a Discussion](https://github.com/SelfControlApp/selfcontrol/discussions/new)
 * * If it's a specific, reproducible bug that likely affects many other people, [search our Issues repository](https://github.com/SelfControlApp/selfcontrol/issues) to see if anyone has already reported the same bug. If not, [file a bug report](https://github.com/SelfControlApp/selfcontrol/issues/new?assignees=&labels=bug&template=---bug-report.md&title=).
-* * If it's something that specifically requires Charlie's immediate attention during his limited SelfControl volunteer hours, you can [email him](mailto:charlie+sclastresort@charliestigler.com).
+* * If it's something urgent that requires Charlie's immediate attention during his limited SelfControl volunteer hours, you can [email him](mailto:charlie+sclastresort@charliestigler.com). (Please don't email me for bug reports or feature suggestions, I get far too much email!)
