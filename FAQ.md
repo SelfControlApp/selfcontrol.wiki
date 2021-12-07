@@ -124,11 +124,11 @@ Yes. using :port or *:port notation, gives some flexibility. For example, if you
 1. Add any other things you want to allowlist
 1. Start! You can use File—> Save to save blocklists for easy loading later.
 
-### Q: Can I save my blocklists and allowlists?
+### Q: Can I save my blocklists and allowlists (to reuse lists or transfer them between computers)?
 
-Yes. Under File > Save. Or Command-S. Just like saving everything else on a mac.
+Yes! To save your list as a file, use File > Save Blocklist (or Cmd-S). You can keep this file on your computer for future use, move it to another computer, or even post it on a website.
 
-Maybe you could even post the file on your website to share. Unless it's embarrassing.
+To open this file again, open SelfControl and use File --> Open Blocklist (or Cmd-O). Its contents will be imported into SelfControl, replacing the current list. You can then start a block as normal using your saved list.
 
 ### Q: Can I run SelfControl from the command-line?
 
