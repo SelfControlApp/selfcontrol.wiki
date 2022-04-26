@@ -82,7 +82,9 @@ If that doesn't work, set the timer for 1 minute, do another block, and try agai
 
 ### Q: I blocked a website with SelfControl but I can still access the site, what do I do?
 
-First, try:
+Are you using a proxy or VPN? If so, you need to disable it for SelfControl to work properly.
+
+Otherwise, try:
 
 1. Refreshing the page
 2. Clearing your cache
