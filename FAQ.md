@@ -69,7 +69,7 @@ Yes, but we hide that functionality because it's really easy to screw up longer 
 
 ### Q: Is there a way to schedule blocks for the future, or on a recurring schedule?
 
-No, there isn't, but it is a top feature request so perhaps it'll happen someday. In the meantime, tech-savvy users comfortable with the command line can [check out Andreas Grill's third-party auto-selfcontrol extension](https://github.com/andreasgrill/auto-selfcontrol), which allows scheduling of SelfControl blocks.
+No, there isn't, but it is a top feature request so perhaps it'll happen someday. In the meantime, tech-savvy users comfortable with the command line can [check out Andreas Grill's third-party auto-selfcontrol extension](https://github.com/andreasgrill/auto-selfcontrol), which allows scheduling of SelfControl blocks, or [hammer-control](https://github.com/Pandoks/hammer-control) by Jason Kwok which serves a similar purpose.
 
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
