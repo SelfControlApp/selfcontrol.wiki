@@ -74,7 +74,11 @@ Yes and no. Not within SelfControl, but this is a top feature request so perhaps
 In the meantime, tech-savvy users comfortable with the command line can check out 
 
 - [Andreas Grill's third-party auto-selfcontrol extension](https://github.com/andreasgrill/auto-selfcontrol)
-- [ammer-control](https://github.com/Pandoks/hammer-control) by Jason Kwok which serves a similar purpose.
+- [hammer-control](https://github.com/Pandoks/hammer-control) by Jason Kwok which serves a similar purpose.
+
+### Q: Can I run SelfControl without the admin authorization?
+
+Not within SelfControl, but try the recurring schedule extensions above like [hammer-control](https://github.com/Pandoks/hammer-control).
 
 ### Q: The block is over but I still can't access the site or can only access part of it, how can I fix it?
 Try:
@@ -151,4 +155,4 @@ If you really want to make things happen, you can always do it yourself! This is
 
 ### Q: I found a way to bypass SelfControl!
 
-Alas, nothing is truly invincible. We probably know about it already. Take this as a moment to practice your inner self control!
+Alas, nothing is truly invincible. We probably know about it already. Take this as a moment to practice your inner self control! Or [submit a pull request](https://github.com/SelfControlApp/selfcontrol/issues)!
