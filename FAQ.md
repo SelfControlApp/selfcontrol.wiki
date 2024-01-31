@@ -49,7 +49,7 @@ And for Linux:
 
 * [Chomper](https://github.com/aniketpanjwani/chomper) - GPL and allows you to create blocklists/allowlists of domains and/or specific URLs.
 
-**iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But if you ask nice and pay him well [Simon Remiszewski might build you one of these](http://work.simonremiszewski.com/index.php/project/sabbath/).
+**iOS** is too restricted and the App Store does not allow [GPL](https://www.gnu.org/copyleft/gpl.html) code - get mad at them. But as a workaround, here's a tip: search online for "phone lock box with timer". 
 
 ### Q: SelfControl's timer is at "Finishing" and I can't access my websites. And I'm freaking out!!!
 
